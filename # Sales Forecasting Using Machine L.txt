@@ -1,0 +1,63 @@
+# Sales Forecasting Using Machine Learning
+
+## 1. Project Overview
+Sales Forecasting is a Machine Learning project that predicts future sales using historical sales data.
+
+## 2. Objective
+To analyze historical sales patterns and predict future sales using different Machine Learning algorithms.
+
+## 3. Dataset
+- Dataset: Sample Superstore
+- Total Records: 9,800
+- Target Variable: Sales
+- Features: Order Date, Year, Month, Day, DayOfWeek, and historical sales features.
+
+## 4. Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+## 5. Machine Learning Algorithms
+1. Linear Regression
+2. Random Forest Regressor
+3. Gradient Boosting Regressor
+
+## 6. Project Workflow
+1. Data Collection
+2. Data Cleaning
+3. Data Preprocessing
+4. Feature Engineering
+5. Exploratory Data Analysis
+6. Model Training
+7. Model Comparison
+8. Model Evaluation
+9. Future Sales Prediction
+
+## 7. Model Evaluation
+
+Best Model: Linear Regression
+
+| Metric | Result |
+|---|---:|
+| MAE | 10246.87 |
+| RMSE | 14564.50 |
+| R² Score | 0.6660 |
+
+These are results from the chronological test dataset.
+
+## 8. Future Sales Prediction
+Predicted Sales for January 2019: 42995.70
+
+This is a model forecast and has not been verified against actual January 2019 sales.
+
+## 9. Conclusion
+The project demonstrates how Machine Learning algorithms can analyze historical sales data and forecast future sales. Linear Regression achieved the best result in the initial model comparison.
+
+## 10. Future Scope
+- Improve prediction accuracy.
+- Try advanced time-series models.
+- Develop a web-based sales prediction application.
+- Evaluate models using additional historical data.
